@@ -5,7 +5,7 @@ Tähän repositioon on koottu kaikki Oulun ammattikorkeakoulun pitämän web-tek
 tehtävien kautta on opeteltu käyttämään seuraavia tekniikoita:
 * html
 * Javascript
-> dsaf
+ > dsaf
 * css
 * scss
 
